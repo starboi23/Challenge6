@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Info</title>
+    {% load bootstrap5 %}
+    {% bootstrap_css %}
+    {% bootstrap_javascript %}
+</head>
+<body>
+    <h2>Contact Info</h2>
+    <ul>
+        {% for contact in contacts %}
+            <li>
+                {{ contact.name }}
+                :
+                {{ contact.email }}
+
+            </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'website',
     'hobbies',
     'portfolios',
+    'contacts',
     'bootstrap5',
 
 ]

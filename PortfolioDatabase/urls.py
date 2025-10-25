@@ -24,11 +24,12 @@ from website import views
 from website.views import welcome, contact, hobby, portfolio
 from hobbies.views import detail, hobbies_list, hobby_image_view, success
 from portfolios.views import port_detail, portfolios_list, portfolio_image_view
+from contacts.views import contacts_list
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', welcome),
-    path('contact', contact),
+    path('contact', contacts_list),
     path('hobbies/<int:id>', detail),
     path('hobbies', hobbies_list, name='hobbies'),
 
